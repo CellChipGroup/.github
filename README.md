@@ -142,4 +142,4 @@ Getreidemarkt 9, 1060 Vienna
 https://www.ias.tuwien.ac.at/cellchipgroup  
 https://www.cellchipgroup.org  
 
-max.schimpf@tuwien.ac.at
+Please refer to the [SECURITY.md](SECURITY.md) file for security inquiries and contact information.
