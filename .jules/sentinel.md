@@ -1,0 +1,4 @@
+## 2024-05-17 - Missing Security Policy
+**Vulnerability:** The repository lacks a `SECURITY.md` file, which means there is no clear channel for security researchers to report vulnerabilities responsibly.
+**Learning:** Even documentation-only repositories should have a clear security policy to handle any potential reports (e.g. regarding hosted instances of the documentation or exposed secrets). The security contact is `max.schimpf@tuwien.ac.at`.
+**Prevention:** Establish a template or process to automatically include a `SECURITY.md` file in all new repositories, regardless of their content type.
